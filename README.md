@@ -1,4 +1,4 @@
-# Hi, I'm Tanvi 👋
+# Hi, I'm Tanvi
 
 **AI Product professional** · 5+ years across data, automation and Generative AI · Associate at Cognizant · Bengaluru, India
 
