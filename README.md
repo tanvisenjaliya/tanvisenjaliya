@@ -26,15 +26,16 @@ I turn messy business problems into data and AI products people actually use. At
 - 🏆 **Best Presentation Award**, RTASCE-2021 (VIT Bhopal with IIT ISM Dhanbad), for ML-based security and privacy in healthcare cloud
 
 ### 🛠️ Toolkit
-**Product:** PRDs · Personas · Jobs-to-be-Done · Opportunity Solution Tree · MoSCoW · Success metrics · Agile/Scrum
-**AI & Data:** LLMs · Generative AI · Prompt engineering · NLP · TensorFlow · PyTorch · Scikit-learn
-**Tools:** Python · SQL · PySpark · Power BI · Tableau · Excel · Supabase · Replit · Lovable
+**Product:** PRDs · Personas · Jobs-to-be-Done · Opportunity Solution Tree · MoSCoW · Success metrics · Agile/Scrum <br>
+**AI & Data:** LLMs · Generative AI · Prompt engineering · NLP · TensorFlow · PyTorch · Scikit-learn <br>
+**Tools:** Python · SQL · PySpark · Power BI · Tableau · Excel · Supabase · Replit · Lovable <br>
 
 ### 🎓 Education & certifications
-- MBA, Data Science & Data Analytics, Symbiosis Centre for Information Technology, Pune
-- BE, Computer Science & Engineering, ITM Universe, Vadodara
+- MBA, Data Science & Data Analytics, Symbiosis Centre for Information Technology, Pune (2023)
+- BE, Computer Science & Engineering, ITM Universe, Vadodara (2019) <br>
 - AI Product Management Program, Product Space (2026)
-- Google Associate Data Practitioner (2025) · Google Cloud Digital Leader (2024)
+- Google Associate Data Practitioner (2025)
+- Google Cloud Digital Leader (2024)
 
 ### 📫 Let's connect
-[LinkedIn](https://linkedin.com/in/tanvisenjaliya) · [tanvisenjaliya24@gmail.com](mailto:tanvisenjaliya24@gmail.com) · Portfolio *(link coming soon)*
+[LinkedIn](https://linkedin.com/in/tanvisenjaliya) · [tanvisenjaliya24@gmail.com](mailto:tanvisenjaliya24@gmail.com) · [Portfolio](https://theproductspace.in/portfolio/tanvi-senjaliya-47105)
